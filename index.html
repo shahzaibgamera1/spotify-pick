@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sofia's Spotify pick</title>
+  <meta name="description" content="Sofia's Spotify pick: a four-step page curated by @itsMocoAi that ends with a link to Spotify's public Premium page.">
+  <meta property="og:title" content="Sofia's Spotify pick">
+  <meta property="og:description" content="A four-step page curated by @itsMocoAi. It ends with a link to Spotify's public Premium page.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shahzaibgamera1.github.io/spotify-pick/">
+  <meta property="og:image" content="https://shahzaibgamera1.github.io/spotify-pick/assets/og-card-v1.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sofia's Spotify pick">
+  <meta name="twitter:description" content="A four-step page curated by @itsMocoAi. It ends with a link to Spotify's public Premium page.">
+  <meta name="twitter:image" content="https://shahzaibgamera1.github.io/spotify-pick/assets/og-card-v1.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-scene" aria-hidden="true">
+    <span class="bg-square s1"></span>
+    <span class="bg-square s2"></span>
+    <span class="bg-square s3"></span>
+    <span class="bg-square s4"></span>
+    <span class="bg-square s5"></span>
+    <svg class="pixel-ground" viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M0 120 V86 H80 V68 H170 V86 H280 V54 H390 V78 H510 V62 H630 V90 H740 V58 H860 V82 H980 V66 H1100 V86 H1200 V120 Z" fill="rgba(6,40,18,.30)"/>
+      <path d="M0 120 V104 H130 V90 H290 V106 H460 V92 H640 V108 H810 V94 H990 V106 H1200 V120 Z" fill="rgba(6,40,18,.38)"/>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <header class="site-header">
+      <p class="brand">Sofia 💙 <span>@itsMocoAi</span></p>
+      <p class="pick-pill">pick</p>
+    </header>
+
+    <h1>Sofia's Spotify pick</h1>
+    <p class="lede">Four short steps, then a link to Spotify's public Premium page. A Spotify Premium free trial may be listed there.</p>
+
+    <div class="scene">
+      <svg class="float-deco" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+        <rect x="3" y="2" width="2" height="10" fill="#111"/>
+        <rect x="5" y="2" width="7" height="2" fill="#111"/>
+        <rect x="10" y="4" width="2" height="6" fill="#111"/>
+        <rect x="2" y="11" width="4" height="3" fill="#ffd21f" stroke="#111" stroke-width="1"/>
+        <rect x="9" y="9" width="4" height="3" fill="#f6f1e3" stroke="#111" stroke-width="1"/>
+      </svg>
+
+      <main class="card">
+        <div class="window-bar" aria-hidden="true">
+          <span class="dots"><i></i><i></i><i class="hollow"></i></span>
+          <span class="window-title">sofia.exe</span>
+          <span class="window-menu">- □ x</span>
+        </div>
+
+        <div class="progress" id="progress" role="group" aria-label="Step progress">
+          <div class="bars" aria-hidden="true">
+            <div class="bar on" data-bar="1"></div>
+            <div class="bar" data-bar="2"></div>
+            <div class="bar" data-bar="3"></div>
+            <div class="bar" data-bar="4"></div>
+          </div>
+          <p class="progress-text" id="progressText">Step 1 of 4</p>
+        </div>
+
+        <section id="step1" class="step" aria-labelledby="step1Title">
+          <h2 id="step1Title">Paste a post link</h2>
+          <p class="sub">Paste a link to any post from @itsMocoAi.</p>
+          <label class="field-label" for="postUrl">X post link</label>
+          <input
+            type="url"
+            id="postUrl"
+            name="postUrl"
+            inputmode="url"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="https://x.com/itsMocoAi/status/…"
+            aria-describedby="postError"
+          >
+          <p class="error" id="postError" role="alert" hidden></p>
+          <button class="btn btn-primary" id="step1Continue" type="button">Continue</button>
+        </section>
+
+        <section id="step2" class="step hidden" aria-labelledby="step2Title">
+          <h2 id="step2Title">Follow @itsMocoAi</h2>
+          <p class="sub">Open the follow page on X, then come back and continue.</p>
+          <p class="chip">Post link added</p>
+          <a
+            class="btn btn-primary"
+            id="followBtn"
+            href="https://x.com/intent/follow?screen_name=itsMocoAi"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Follow @itsMocoAi</a>
+          <button class="btn btn-continue" id="step2Continue" type="button" disabled>Continue</button>
+          <p class="hint" id="followHint">Continue turns on after you tap Follow. This page cannot confirm a follow.</p>
+        </section>
+
+        <section id="step3" class="step hidden" aria-labelledby="step3Title">
+          <h2 id="step3Title">Like or repost</h2>
+          <p class="sub">Like or repost the post you pasted. Either one is enough.</p>
+          <p class="chip">Follow step done</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" id="likeBtn" href="#" target="_blank" rel="noopener noreferrer">Like</a>
+            <a class="btn btn-primary" id="repostBtn" href="#" target="_blank" rel="noopener noreferrer">Repost</a>
+          </div>
+          <button class="btn btn-continue" id="step3Continue" type="button" disabled>Continue</button>
+          <p class="hint" id="engageHint">Continue turns on after you tap Like or Repost. This page cannot confirm either action.</p>
+        </section>
+
+        <section id="step4" class="step hidden" aria-labelledby="step4Title">
+          <h2 id="step4Title">Spotify pick</h2>
+          <p class="sub">Open Spotify's public Premium page to see what is available, including any Spotify Premium free trial.</p>
+          <a
+            class="btn btn-reveal"
+            id="spotifyBtn"
+            href="https://www.spotify.com/premium/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Open Spotify Premium</a>
+          <p class="hint">Offer eligibility depends on your country and account.</p>
+        </section>
+
+        <footer class="site-footer">
+          <a href="https://x.com/itsMocoAi" target="_blank" rel="noopener noreferrer">Curated by @itsMocoAi</a>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
